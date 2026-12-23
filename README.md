@@ -17,6 +17,15 @@ decompiled output. The process, the roles and the origin of every part are docum
 [DECISIONS.md](DECISIONS.md). Comments in the sources cite the specification by chapter (`SPEC/…`,
 `FORMATS`) and sometimes name the reference program (`gm168-oracle`, "the oracle"); neither is distributed.
 
+## Sensor setup (and a note for those without Windows)
+
+This project is only the matcher. Enrolling and verifying on real hardware also needs the libfprint
+driver and the sensor's per-device key (`psk.bin`) in place. That key is normally recovered once on
+Windows. If you do not have Windows, the separate project
+[`mrcook1e-ai/goodix-gm168sec`](https://github.com/mrcook1e-ai/goodix-gm168sec) recovers the key on Linux
+(read-only, for this exact sensor) and ships `.deb`, `.rpm` and Arch packages. It is a different codebase
+with its own licence (LGPL-2.1-or-later) and is not part of this matcher.
+
 ## Trademarks and affiliation
 
 Goodix and GM168SEC are designations of their respective owners. They are mentioned here only to state
