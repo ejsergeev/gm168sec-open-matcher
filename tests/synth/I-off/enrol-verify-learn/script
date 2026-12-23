@@ -1,0 +1,56 @@
+INIT @dark
+PING
+QUALITY ../in/frames/syn-f0-touch-00.raw16
+QUALITY ../in/frames/syn-x-faint.raw16
+QUALITY ../in/frames/syn-x-corner.raw16
+QUALITY ../in/frames/syn-x-nofinger.raw16
+QUALITY ../in/frames/syn-x-spikes.raw16
+EBEGIN
+EADD ../in/frames/syn-f2-enroll-00.raw16 0
+EADD ../in/frames/syn-f2-enroll-01.raw16 0
+EADD ../in/frames/syn-f2-enroll-02.raw16 0
+EADD ../in/frames/syn-f2-enroll-03.raw16 0
+EADD ../in/frames/syn-f2-enroll-03x.raw16 0
+EADD ../in/frames/syn-f2-enroll-04.raw16 0
+EADD ../in/frames/syn-f2-enroll-05.raw16 0
+EADD ../in/frames/syn-x-faint.raw16 0
+EADD ../in/frames/syn-x-corner.raw16 0
+EADD ../in/frames/syn-f2-enroll-06.raw16 0
+EADD ../in/frames/syn-f2-enroll-07.raw16 0
+EADD ../in/frames/syn-f2-enroll-08.raw16 0
+EADD ../in/frames/syn-f2-enroll-09.raw16 0
+EADD ../in/frames/syn-f2-enroll-10.raw16 0
+EADD ../in/frames/syn-f2-enroll-11.raw16 0
+EADD ../in/frames/syn-f2-enroll-12.raw16 0
+EADD ../in/frames/syn-f2-enroll-13.raw16 0
+EADD ../in/frames/syn-f2-enroll-14.raw16 0
+EADD ../in/frames/syn-f2-enroll-15.raw16 0
+EADD ../in/frames/syn-f2-enroll-16.raw16 0
+EADD ../in/frames/syn-f2-enroll-17.raw16 0
+EADD ../in/frames/syn-f2-enroll-18.raw16 0
+EADD ../in/frames/syn-f2-enroll-19.raw16 0
+EADD ../in/frames/syn-f2-enroll-20.raw16 0
+EADD ../in/frames/syn-f2-enroll-21.raw16 0
+EADD ../in/frames/syn-f2-enroll-03x.raw16 1
+EFINISH
+IDENTIFY ../in/frames/syn-f2-touch-00.raw16 1 1 T1
+IDENTIFY ../in/frames/syn-f0-touch-00.raw16 1 1 T1
+IDENTIFY ../in/frames/syn-f2-touch-01.raw16 1 1 T1
+IDENTIFY ../in/frames/syn-f1-touch-01.raw16 1 1 T1
+IDENTIFY ../in/frames/syn-f2-touch-02.raw16 1 1 T1
+IDENTIFY ../in/frames/syn-f2-touch-02.raw16 1 1 T1
+IDENTIFY ../in/frames/syn-f2-touch-03.raw16 1 1 T1
+IDENTIFY ../in/frames/syn-f3-touch-03.raw16 1 1 T1
+IDENTIFY ../in/frames/syn-f2-touch-04.raw16 1 1 T1
+IDENTIFY ../in/frames/syn-f0-touch-04.raw16 1 1 T1
+IDENTIFY ../in/frames/syn-f2-touch-05.raw16 1 1 T1
+IDENTIFY ../in/frames/syn-f1-touch-05.raw16 1 1 T1
+IDENTIFY ../in/frames/syn-f2-touch-06.raw16 1 1 T1
+IDENTIFY ../in/frames/syn-f2-touch-06.raw16 1 1 T1
+IDENTIFY ../in/frames/syn-f2-touch-07.raw16 1 1 T1
+IDENTIFY ../in/frames/syn-f3-touch-07.raw16 1 1 T1
+IDENTIFY ../in/frames/syn-f2-touch-08.raw16 1 1 T1
+IDENTIFY ../in/frames/syn-f0-touch-08.raw16 1 1 T1
+IDENTIFY ../in/frames/syn-f2-touch-09.raw16 1 1 T1
+IDENTIFY ../in/frames/syn-f1-touch-09.raw16 1 1 T1
+IDENTIFY ../in/frames/syn-x-faint.raw16 1 1 T1

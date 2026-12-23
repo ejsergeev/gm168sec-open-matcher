@@ -1,0 +1,30 @@
+QUALITY ../in/frames/syn-f0-touch-00.raw16
+PING
+INIT ../in/dark-bad.raw16
+INIT @dark
+INIT @dark
+INIT ../in/dark-bad.raw16
+OP 0
+OP 9
+SHORT 2 ../in/frames/syn-f0-touch-00.raw16 100
+SHORT 2 ../in/frames/syn-f0-touch-00.raw16 10241
+EADD ../in/frames/syn-f0-enroll-00.raw16 0
+EFINISH
+EBEGIN
+EFINISH
+EBEGIN
+EADD ../in/frames/syn-x-faint.raw16 0
+EADD ../in/frames/syn-f0-enroll-00.raw16 0
+EADD ../in/frames/syn-f0-enroll-00.raw16 0
+EADD ../in/frames/syn-f0-enroll-00.raw16 1
+EBEGIN
+EADD ../in/frames/syn-f1-enroll-00.raw16 0
+EADD ../in/frames/syn-f1-enroll-05.raw16 0
+EFINISH
+IDENTIFY ../in/frames/syn-f1-touch-01.raw16 0 0 -
+IDENTIFY ../in/frames/syn-f1-touch-01.raw16 0 1 EMPTY
+IDENTIFY ../in/frames/syn-f1-touch-01.raw16 0 2 T1,LONG
+IDENTIFY ../in/frames/syn-f1-touch-01.raw16 0 2 T1
+IDENTIFY ../in/frames/syn-x-corner.raw16 0 1 T1
+IDENTIFY ../in/frames/syn-f1-touch-01.raw16 0 1 T1
+IDENTIFY ../in/frames/syn-f1-touch-02.raw16 1 2 T1,T1
